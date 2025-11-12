@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>COMP 318 Password Generator</title>
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <h1>COMP 318 Password Generator</h1>
+
+    <button id="generate">Generate Password</button>
+    <p id="password-display"></p>
+
+    <!-- Preferences Dialog -->
+    <dialog id="password-preferences">
+      <form method="dialog">
+        <h2>Password preferences</h2>
+        <p>
+          <label for="password-length">Password Length:</label>
+          <input type="number" id="password-length" name="password-length">
+        </p>
+        <p>
+          <input
+            type="checkbox"
+            id="include-lowercase"
+            data-charset="lowercase"
+          >
+          <label for="include-lowercase">Include Lowercase Characters</label>
+        </p>
+        <p>
+          <input
+            type="checkbox"
+            id="include-uppercase"
+            data-charset="uppercase"
+          >
+          <label for="include-uppercase">Include Uppercase Characters</label>
+        </p>
+        <p>
+          <input type="checkbox" id="include-numeric" data-charset="numeric">
+          <label for="include-numeric">Include Numeric Characters</label>
+        </p>
+        <p>
+          <input type="checkbox" id="include-special" data-charset="special">
+          <label for="include-special">Include Special Characters</label>
+        </p>
+        <p id="error-message" aria-live="polite"></p>
+        <footer>
+          <button id="cancel" type="button">Cancel</button>
+          <button type="submit">Generate</button>
+        </footer>
+      </form>
+    </dialog>
+  </body>
+</html>

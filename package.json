@@ -1,0 +1,15 @@
+{
+  "name": "passwordgenerator",
+  "version": "1.0.0",
+  "description": "COMP 318 Password Generator",
+  "browserslist": "defaults",
+  "scripts": {
+    "check": "tsc && biome check --write",
+    "start": "build318 serve -w -c styles:styles -c html:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.6",
+    "build318": "github:RICE-COMP318-MAIN/build318#v0.8.0",
+    "typescript": "^5.9.3"
+  }
+}
